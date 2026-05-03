@@ -1,0 +1,8 @@
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+build/
+.vscode/
+.DS_Store
+sourcemap.json
